@@ -173,12 +173,12 @@ window.OUTFIT_CONFIG = {
   // -------------------------------------------------------------------------
   pet1: {
     // whole: true keeps a bra in one piece on the body (cups and straps never go off with an arm).
-    topUnderwear:      [{ id: "topunderwear1", whole: true }, { id: "topunderwear2", whole: true }, { id: "topunderwear3", whole: true }, { id: "topunderwear4", whole: true }],
+    topUnderwear:      [{ id: "topunderwear1", whole: true }, { id: "topunderwear2", whole: true }, { id: "topunderwear3", whole: true }, { id: "topunderwear4", whole: true }, { id: "topunderwear5", whole: true }],
     bottomUnderwear:   [{ id: "bottomunderwear1", hangs: true }, "bottomunderwear2", "bottomunderwear3", "bottomunderwear4"],
     onepieceUnderwear: ["onepieceunderwear1"],
     top:               [{ id: "top1", stiff: true }, { id: "top2", stiff: true, cuffs: true }],
     bottom:            ["pants1","pants2", { id: "skirt1", blows: true }],
-    dress:             [{ id: "dress1", back: true, onePieceSleeves: false, blows: 790 }, { id: "dress3", thumbnail: "dress3full", onePieceSleeves: false, blows: 812 }],
+    dress:             [{ id: "dress1", back: true, onePieceSleeves: false, blows: 790 }, { id: "dress2", thumbnail: "dress2full", onePieceSleeves: false, blows: 858 }, { id: "dress3", thumbnail: "dress3full", onePieceSleeves: false, blows: 812 }],
     bodysuit:          ["bodysuit1"],
     // Sleeves: jacket1_arm_L.png / jacket1_arm_R.png (boy: jacket1_arm_L_2.png / jacket1_arm_R_2.png).
     jacket:            ["jacket1"],
@@ -188,7 +188,7 @@ window.OUTFIT_CONFIG = {
     bunnysuitbow:      ["bunnysuitbow1"],
     glasses:           ["glasses1"],
     ears:              ["ears1"],
-    hat:               ["hat1"],
+    hat:               ["hat1", "hat2", "hat3"],
   },
 
   // -------------------------------------------------------------------------
@@ -205,7 +205,7 @@ window.OUTFIT_CONFIG = {
     bodysuit:          ["bodysuit1_2"],
     jacket:            ["jacket1_2"],
     socks:             ["socks1_2"],
-    shoes:             ["shoes1_2"],
+    shoes:             ["shoes1_2", "shoes2_2"],
     glove:             ["glove1_2"],
     bunnysuitbow:      ["bunnysuitbow1_2"],
     glasses:           ["glasses1_2"],
