@@ -139,6 +139,7 @@ window.OUTFIT_CONFIG = {
     // what is under it shows. Lower invert (e.g. 1.2) for a skirt that only
     // lifts flat to the waist; leave it out for a gentle billow.
     dress1: { style: "lift", region: DRESS1_SKIRT, backRegion: DRESS1_SKIRT, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
+    dress3: { style: "lift", region: { left: 0.32, right: 0.68, top: 0.715, bottom: 0.835 }, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
   },
 
   // -------------------------------------------------------------------------
@@ -177,7 +178,7 @@ window.OUTFIT_CONFIG = {
     onepieceUnderwear: ["onepieceunderwear1"],
     top:               [{ id: "top1", stiff: true }, { id: "top2", stiff: true, cuffs: true }],
     bottom:            ["pants1","pants2", { id: "skirt1", blows: true }],
-    dress:             [{ id: "dress1", back: true, onePieceSleeves: false, blows: 790 }],
+    dress:             [{ id: "dress1", back: true, onePieceSleeves: false, blows: 790 }, { id: "dress3", thumbnail: "dress3full", onePieceSleeves: false, blows: 812 }],
     bodysuit:          ["bodysuit1"],
     // Sleeves: jacket1_arm_L.png / jacket1_arm_R.png (boy: jacket1_arm_L_2.png / jacket1_arm_R_2.png).
     jacket:            ["jacket1"],
