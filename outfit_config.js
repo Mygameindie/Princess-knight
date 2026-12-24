@@ -188,7 +188,7 @@ window.OUTFIT_CONFIG = {
     bunnysuitbow:      ["bunnysuitbow1"],
     glasses:           ["glasses1"],
     ears:              ["ears1"],
-    hat:               ["hat1", "hat2", "hat3"],
+    hat:               ["hat1", "hat2", "hat3", "hat4"],
   },
 
   // -------------------------------------------------------------------------
@@ -210,7 +210,7 @@ window.OUTFIT_CONFIG = {
     bunnysuitbow:      ["bunnysuitbow1_2"],
     glasses:           ["glasses1_2"],
     ears:              ["ears1_2"],
-    hat:               ["hat1_2"],
+    hat:               ["hat1_2", "hat2_2"],
   },
 
   // What each character is already wearing when the game starts.
