@@ -52,11 +52,11 @@
 // ===========================================================
 
 // The moving skirt piece of dress1, as fractions (0..1) of the picture.
-// The gold dress: the skirt flares out from its waist (y 818 of 1134, just
-// above the white scallops) down to the hem (y 942), x 275..576. Everything
-// above it (bust, bodice, neckline) stays on the body.
+// Princess dress: the skirt flares out from its waist (y 790 of 1134)
+// down to the hem (y 1095), x 207..644. Everything above it
+// (bust, bodice, neckline) stays on the body.
 const DRESS1_SKIRT = {
-  left: 0.31, right: 0.69, top: 0.72, bottom: 0.84,
+  left: 0.24, right: 0.76, top: 0.695, bottom: 0.97,
 };
 
 //  RAGDOLL (ported from Computer-pet): each pixel of a garment moves with the
@@ -133,8 +133,8 @@ window.OUTFIT_CONFIG = {
     curve: 0.12,
   },
 },
-    // The gold skirt of dress1. Its back picture has the same skirt in the same
-    // place, so the back piece uses the same box and lifts together with it.
+    // The princess skirt of dress1. A back picture, if added, uses the
+    // same box and lifts together with it.
     // Blown hard: the skirt flips up round the waist like a tulip (invert), so
     // what is under it shows. Lower invert (e.g. 1.2) for a skirt that only
     // lifts flat to the waist; leave it out for a gentle billow.
@@ -177,7 +177,7 @@ window.OUTFIT_CONFIG = {
     onepieceUnderwear: ["onepieceunderwear1"],
     top:               [{ id: "top1", stiff: true }, { id: "top2", stiff: true, cuffs: true }],
     bottom:            ["pants1","pants2", { id: "skirt1", blows: true }],
-    dress:             [{ id: "dress1", back: true, onePieceSleeves: false }],
+    dress:             [{ id: "dress1", back: true, onePieceSleeves: false, blows: 790 }],
     bodysuit:          ["bodysuit1"],
     // Sleeves: jacket1_arm_L.png / jacket1_arm_R.png (boy: jacket1_arm_L_2.png / jacket1_arm_R_2.png).
     jacket:            ["jacket1"],
