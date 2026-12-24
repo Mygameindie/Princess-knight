@@ -1103,7 +1103,17 @@
       im.alt = it.label || "";
       im.draggable = false;
       im.style.cssText = "flex:1;width:48px;height:48px;object-fit:contain;";
-      im.onerror = () => { im.replaceWith(emojiFallback()); };
+      // If a configured full-art thumbnail is missing, keep the wearable icon.
+      let triedWearable = thumbnail === it.img;
+      im.onerror = () => {
+        if (!triedWearable && it.img && !it.img._failed) {
+          triedWearable = true;
+          im.src = it.img.src;
+          cropToContent(it.img.src, im);
+        } else {
+          im.replaceWith(emojiFallback());
+        }
+      };
       b.appendChild(im);
     } else {
       b.appendChild(emojiFallback());
