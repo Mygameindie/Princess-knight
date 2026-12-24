@@ -60,7 +60,7 @@ window.OUTFIT_PRESETS = [
     colors:  { top: "Pink", bottom: "Purple" },
     // Boy version: no skirt — same look with pants.
     pet2: {
-      clothes: { bottomUnderwear: "bottomunderwear1_2",shoes: "shoes1_2", socks: "socks1_2",hat: "hat1_2" },
+      clothes: { bottomUnderwear: "bottomunderwear1_2",shoes: "shoes2_2", socks: "socks1_2",hat: "hat1_2" },
       colors:  { top: "Pink", bottom: "Purple" },
     },
   },
