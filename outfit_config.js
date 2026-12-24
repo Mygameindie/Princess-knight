@@ -224,11 +224,9 @@ window.OUTFIT_CONFIG = {
     },
     pet2: {
       bottomUnderwear: "boxers1_2",
-	  socks: "socks1_2",
-	  hat: "hat1_2",
-	  shoes: "shoes1_2",
-	  jacket: "jacket1_2",
-	  bottom: "pants1_2"
+      top: "top1_2",
+      bottom: "pants1_2",
+      shoes: "shoes1_2"
     },
   },
 };

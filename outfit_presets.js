@@ -50,7 +50,7 @@ window.OUTFIT_PRESETS = [
       bottomUnderwear: "bottomunderwear1",shoes: "shoes1", socks: "socks1",
       dress: "dress1"},
 	  pet2: {
-      clothes: { jacket: "jacket1_2", bottom: "pants1_2", bottomUnderwear: "bottomunderwear1_2",shoes: "shoes1_2", socks: "socks1_2",hat: "hat1_2" },
+      clothes: { bottomUnderwear: "boxers1_2", top: "top1_2", bottom: "pants1_2", shoes: "shoes1_2" },
   },
 },
   {
