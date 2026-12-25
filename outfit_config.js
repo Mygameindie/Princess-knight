@@ -123,7 +123,7 @@ window.OUTFIT_CONFIG = {
   region: {
     left: 0.33,
     right: 0.77,
-    top: 0.67,
+    top: 0.30,
     bottom: 0.810,
   },
   tune: {
