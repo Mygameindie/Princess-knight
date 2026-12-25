@@ -56,7 +56,7 @@
 // down to the hem (y 1095), x 207..644. Everything above it
 // (bust, bodice, neckline) stays on the body.
 const DRESS1_SKIRT = {
-  left: 0.24, right: 0.76, top: 0.695, bottom: 0.97,
+  left: 0.24, right: 0.76, top: 0.695, bottom: 0.99,
 };
 
 //  RAGDOLL (ported from Computer-pet): each pixel of a garment moves with the
