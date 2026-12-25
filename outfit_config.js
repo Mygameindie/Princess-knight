@@ -26,8 +26,8 @@
 //  doesn't exist yet is hidden from that character, so you can add his art
 //  one picture at a time.
 //
-//  BOY CLOTHING RULES come from this file: he simply has no dress, skirt,
-//  top-underwear or one-piece list, so those tabs never appear for him.
+//  BOY CLOTHING RULES come from this file: he has a dress list, but no skirt,
+//  top-underwear or one-piece list.
 //  A category left out of a character's list is hidden from that
 //  character's Dress Up panel — that is all it takes to change what he can wear.
 //
@@ -193,8 +193,8 @@ window.OUTFIT_CONFIG = {
 
   // -------------------------------------------------------------------------
   // PET 2 — character 2, the BOY. Boy clothing rules:
-  // no top underwear, no one-piece underwear, no dress, no skirt. He wears
-  // boxers and pants instead, but CAN wear a bunnysuit bow and a bodysuit.
+  // no top underwear, no one-piece underwear, no skirt. He can wear
+  // boxers, pants, a dress, a bunnysuit bow and a bodysuit.
   // Art uses the "_2" suffix (e.g. "top1_2"); drop the matching PNGs in
   // images/. Any category left out here is hidden from his Dress Up panel.
   // -------------------------------------------------------------------------
@@ -202,6 +202,7 @@ window.OUTFIT_CONFIG = {
     bottomUnderwear:   ["bottomunderwear1_2", "boxers1_2", "boxers2_2"],
     top:               ["top1_2"],
     bottom:            ["pants1_2"],
+    dress:             [{ id: "dress1_2", onePieceSleeves: false, blows: 790 }],
     bodysuit:          ["bodysuit1_2"],
     jacket:            ["jacket1_2"],
     socks:             ["socks1_2"],
