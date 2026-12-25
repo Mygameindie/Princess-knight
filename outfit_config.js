@@ -124,7 +124,7 @@ window.OUTFIT_CONFIG = {
     left: 0.33,
     right: 0.77,
     top: 0.67,
-    bottom: 0.2,
+    bottom: 0.820,
   },
   tune: {
     flare: 1.9,
