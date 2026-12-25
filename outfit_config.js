@@ -127,10 +127,7 @@ window.OUTFIT_CONFIG = {
     bottom: 0.820,
   },
   tune: {
-    flare: 1.9,
-    lift: 0.90,
-    wave: 0.01,
-    curve: 0.12,
+    lift: 0.1, flare: 0.6, curve: 0.12, invert: 1.9,
   },
 },
     // The princess skirt of dress1. A back picture, if added, uses the
