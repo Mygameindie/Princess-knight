@@ -44,6 +44,19 @@
 
 window.OUTFIT_PRESETS = [
   {
+    // Girl only: the shared preset UI skips entries with an empty name.
+    get name() { return window.activePetIndex === 1 ? "" : "knight"; },
+    emoji: "🛡️",
+    clothes: { top: "knight_top", bottom: "knight_pants", shoes: "knight_shoes", hat: "knight_hat" },
+    // A stale button must not change the boy if the selected pet has changed.
+    get pet2() {
+      return {
+        clothes: { ...window.selectedClothes?.[1] },
+        colors: { ...window.clothingColors?.[1] },
+      };
+    },
+  },
+  {
     name: "Casual",
     emoji: "👕",
     clothes: { hat: "hat1",
@@ -98,3 +111,19 @@ window.OUTFIT_PRESETS = [
     clothes: {}, // take everything off
   },
 ];
+
+// Close the preset list when switching characters so girl-only entries never
+// remain visible for the boy. Keep the shared engine unchanged.
+(() => {
+  const setActivePet = window.setActivePet;
+  if (typeof setActivePet !== "function") return;
+  window.setActivePet = function (...args) {
+    const previous = window.activePetIndex;
+    const result = setActivePet.apply(this, args);
+    if (previous !== window.activePetIndex) {
+      const panel = document.getElementById("preset-panel");
+      if (panel) panel.style.display = "none";
+    }
+    return result;
+  };
+})();

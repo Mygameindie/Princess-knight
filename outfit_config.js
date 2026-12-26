@@ -174,19 +174,19 @@ window.OUTFIT_CONFIG = {
     topUnderwear:      [{ id: "topunderwear1", whole: true }, { id: "topunderwear2", whole: true }, { id: "topunderwear3", whole: true }, { id: "topunderwear4", whole: true }, { id: "topunderwear5", whole: true }],
     bottomUnderwear:   [{ id: "bottomunderwear1", hangs: true }, "bottomunderwear2", "bottomunderwear3", "bottomunderwear4"],
     onepieceUnderwear: ["onepieceunderwear1"],
-    top:               [{ id: "top1", stiff: true }, { id: "top2", stiff: true, cuffs: true }],
-    bottom:            ["pants1","pants2", { id: "skirt1", blows: true }],
+    top:               [{ id: "top1", stiff: true }, { id: "top2", stiff: true, cuffs: true }, { id: "knight_top", label: "Knight Armor", stiff: true, onePieceSleeves: false }],
+    bottom:            ["pants1","pants2", { id: "skirt1", blows: true }, { id: "knight_pants", label: "Knight Pants" }],
     dress:             [{ id: "dress1", back: true, onePieceSleeves: false, blows: 790 }, { id: "dress2", thumbnail: "dress2full", onePieceSleeves: false, blows: 858 }, { id: "dress3", thumbnail: "dress3full", onePieceSleeves: false, blows: 812 }],
     bodysuit:          ["bodysuit1"],
     // Sleeves: jacket1_arm_L.png / jacket1_arm_R.png (boy: jacket1_arm_L_2.png / jacket1_arm_R_2.png).
     jacket:            ["jacket1"],
     socks:             ["socks1"],
-    shoes:             ["shoes1"],
+    shoes:             ["shoes1", { id: "knight_shoes", label: "Knight Boots" }],
     glove:             ["glove1"],
     bunnysuitbow:      ["bunnysuitbow1"],
     glasses:           ["glasses1"],
     ears:              ["ears1"],
-    hat:               ["hat1", "hat2", "hat3", "hat4"],
+    hat:               ["hat1", "hat2", "hat3", "hat4", { id: "knight_hat", label: "Knight Helmet" }],
   },
 
   // -------------------------------------------------------------------------
