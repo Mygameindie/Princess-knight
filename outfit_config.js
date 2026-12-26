@@ -222,7 +222,8 @@ window.OUTFIT_CONFIG = {
       bottomUnderwear: "bottomunderwear1",
       dress: "dress1",
 	  socks: "socks1",
-	  shoes: "shoes1"
+	  shoes: "shoes1",
+	  bow:"bow1"
     },
     pet2: {
 		hat: "hat1_2",
