@@ -212,7 +212,7 @@ window.OUTFIT_CONFIG = {
     bow:               ["bow1_2"],
     glasses:           ["glasses1_2"],
     ears:              ["ears1_2"],
-    hat:               ["hat1_2", "hat2_2"],
+    hat:               ["hat1_2", "hat2_2", "hat3_2"],
   },
 
   // What each character is already wearing when the game starts.
