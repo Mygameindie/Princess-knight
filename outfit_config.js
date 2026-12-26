@@ -185,7 +185,7 @@ window.OUTFIT_CONFIG = {
     shoes:             ["shoes1", { id: "knight_shoes", label: "Knight Boots" }],
     glove:             ["glove1"],
     bunnysuitbow:      ["bunnysuitbow1"],
-    bow:               ["bow1"],
+    bow:               ["bow1","bow2"],
     glasses:           ["glasses1"],
     ears:              ["ears1"],
     hat:               ["hat1", "hat2", "hat3", "hat4", { id: "knight_hat", label: "Knight Helmet" }],
