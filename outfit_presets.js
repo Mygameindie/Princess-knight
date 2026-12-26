@@ -44,6 +44,19 @@
 
 window.OUTFIT_PRESETS = [
   {
+    // Boy only: the shared preset UI skips entries with an empty name.
+    get name() { return window.activePetIndex === 1 ? "princess" : ""; },
+    emoji: "👑",
+    pet2: { clothes: { dress: "dress1_2", bottomUnderwear: "bottomunderwear1_2" } },
+    // A stale button must not change the girl if the selected pet has changed.
+    get pet1() {
+      return {
+        clothes: { ...window.selectedClothes?.[0] },
+        colors: { ...window.clothingColors?.[0] },
+      };
+    },
+  },
+  {
     // Girl only: the shared preset UI skips entries with an empty name.
     get name() { return window.activePetIndex === 1 ? "" : "knight"; },
     emoji: "🛡️",
