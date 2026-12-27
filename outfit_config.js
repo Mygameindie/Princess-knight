@@ -142,7 +142,7 @@ window.OUTFIT_CONFIG = {
     dress2: {
       style: "flow",
       region: { left: 285 / 851, right: 566 / 851, top: 864 / 1134, bottom: 1116 / 1134 },
-      tune: { lift: 0.32, flare: 0.32, curve: 0.045, wave: 0.055, tilt: 0.08, invert: 0, speed: 0.9 },
+      tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9, speed: 0.9 },
     },
     dress3: { style: "lift", region: { left: 0.32, right: 0.68, top: 0.715, bottom: 0.835 }, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
   },
