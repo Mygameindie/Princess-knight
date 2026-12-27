@@ -137,7 +137,13 @@ window.OUTFIT_CONFIG = {
     // lifts flat to the waist; leave it out for a gentle billow.
     dress1: { style: "lift", region: DRESS1_SKIRT, backRegion: DRESS1_SKIRT, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
     dress1_2: { style: "lift", region: DRESS1_SKIRT, backRegion: DRESS1_SKIRT, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
-	dress2: { style: "lift", region: DRESS1_SKIRT, backRegion: DRESS1_SKIRT, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
+    // Dress 2 has a fitted bodice and a narrower, ankle-length skirt. Pin the
+    // cloth just below its waist seam and include the full hem (y=1112).
+    dress2: {
+      style: "flow",
+      region: { left: 285 / 851, right: 566 / 851, top: 864 / 1134, bottom: 1116 / 1134 },
+      tune: { lift: 0.32, flare: 0.32, curve: 0.045, wave: 0.055, tilt: 0.08, invert: 0, speed: 0.9 },
+    },
     dress3: { style: "lift", region: { left: 0.32, right: 0.68, top: 0.715, bottom: 0.835 }, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
   },
 
@@ -178,7 +184,7 @@ window.OUTFIT_CONFIG = {
     onepieceUnderwear: ["onepieceunderwear1"],
     top:               [{ id: "top1", stiff: true }, { id: "top2", stiff: true, cuffs: true }, { id: "knight_top", label: "Knight Armor", stiff: true, onePieceSleeves: false }],
     bottom:            ["pants1","pants2", { id: "skirt1", blows: true }, { id: "knight_pants", label: "Knight Pants" }],
-    dress:             [{ id: "dress1", back: true, onePieceSleeves: false, blows: 790 }, { id: "dress2", thumbnail: "dress2full", onePieceSleeves: false, blows: 858 }, { id: "dress3", thumbnail: "dress3full", onePieceSleeves: false, blows: 812 }],
+    dress:             [{ id: "dress1", back: true, onePieceSleeves: false, blows: 790 }, { id: "dress2", thumbnail: "dress2full", onePieceSleeves: false, blows: 864 }, { id: "dress3", thumbnail: "dress3full", onePieceSleeves: false, blows: 812 }],
     bodysuit:          ["bodysuit1"],
     // Sleeves: jacket1_arm_L.png / jacket1_arm_R.png (boy: jacket1_arm_L_2.png / jacket1_arm_R_2.png).
     jacket:            ["jacket1"],
