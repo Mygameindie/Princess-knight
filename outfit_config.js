@@ -137,6 +137,7 @@ window.OUTFIT_CONFIG = {
     // lifts flat to the waist; leave it out for a gentle billow.
     dress1: { style: "lift", region: DRESS1_SKIRT, backRegion: DRESS1_SKIRT, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
     dress1_2: { style: "lift", region: DRESS1_SKIRT, backRegion: DRESS1_SKIRT, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
+	dress2: { style: "lift", region: { left: 0.32, right: 0.68, top: 0.715, bottom: 0.835 }, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
     dress3: { style: "lift", region: { left: 0.32, right: 0.68, top: 0.715, bottom: 0.835 }, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
   },
 
