@@ -137,12 +137,12 @@ window.OUTFIT_CONFIG = {
     // lifts flat to the waist; leave it out for a gentle billow.
     dress1: { style: "lift", region: DRESS1_SKIRT, backRegion: DRESS1_SKIRT, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
     dress1_2: { style: "lift", region: DRESS1_SKIRT, backRegion: DRESS1_SKIRT, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
-    // Dress 2 has a fitted bodice and a narrower, ankle-length skirt. Pin the
-    // cloth just below its waist seam and include the full hem (y=1112).
+    // Dress 2: the lower bodice and skirt fold upward in a strong gust.
+    // Pin above the navel (y 786–813), keeping the upper bodice anchored.
     dress2: {
-      style: "flow",
-      region: { left: 285 / 851, right: 566 / 851, top: 864 / 1134, bottom: 1116 / 1134 },
-      tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9, speed: 0.9 },
+      style: "lift",
+      region: { left: 285 / 851, right: 566 / 851, top: 775 / 1134, bottom: 1116 / 1134 },
+      tune: { lift: 0.34, flare: 0.38, curve: 0.04, wave: 0.035, tilt: 0.045, invert: 1.18, speed: 0.9 },
     },
     dress3: { style: "lift", region: { left: 0.32, right: 0.68, top: 0.715, bottom: 0.835 }, tune: { lift: 0.44, flare: 0.6, curve: 0.12, invert: 1.9 } },
   },
