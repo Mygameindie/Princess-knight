@@ -30,10 +30,16 @@
     if (!img) return null;
     if (seamCopies.has(img)) return seamCopies.get(img);
     try {
+      // Keep the entire source image and its original pixel coordinates.
+      // If the source artwork changes dimensions, do not resize or crop it
+      // to fit the seam coordinates, and leave the new artwork untouched.
+      const width = img.naturalWidth || img.width;
+      const height = img.naturalHeight || img.height;
+      if (width !== 851 || height !== 1134) return null;
       const c = document.createElement("canvas");
-      c.width = 851; c.height = 1134;
+      c.width = width; c.height = height;
       const cx = c.getContext("2d", { willReadFrequently: true });
-      cx.drawImage(img, 0, 0, c.width, c.height);
+      cx.drawImage(img, 0, 0);
       const { x0, x1, sampleX } = seamSpecs[side];
       const y0 = 620, y1 = 725;
       const skin = cx.getImageData(sampleX, 650, 1, 1).data;
